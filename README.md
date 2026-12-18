@@ -1,4 +1,4 @@
-# Minhnhatium-font
+# Minhnhatium
 > Version 1.0
 
 This font is created in March 21, 2026
